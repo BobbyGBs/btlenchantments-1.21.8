@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "btlenchantments",
+	"version": "${version}",
+	"name": "BTLEnchantments",
+	"description": "An assortment of enchants to fit with my other mod ideas",
+	"authors": [
+		"B.G.B./BobbysGBs/Bob92519"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/btlenchantments/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.bobbysgbs.btlenchantments.BTLEnchantments"
+		],
+		"fabric-datagen": [
+			"net.bobbysgbs.btlenchantments.BTLEnchantmentsDataGenerator"
+		],
+		"client": [
+			"net.bobbysgbs.btlenchantments.BTLEnchantmentsClient"
+		]
+	},
+	"mixins": [
+		"btlenchantments.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
